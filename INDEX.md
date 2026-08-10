@@ -32,7 +32,8 @@ Hierarchy). The framework name may evolve.
 
 ## What we have decided
 
-Eleven decisions to date, all made on 2026-04-28. Grouped by purpose:
+Thirteen decisions to date (eleven on 2026-04-28, one on 2026-05-21,
+one on 2026-08-10). Grouped by purpose:
 
 **Vault & repository foundation (bootstrap)**
 
@@ -99,6 +100,18 @@ Eleven decisions to date, all made on 2026-04-28. Grouped by purpose:
   modality only. Long-horizon prediction limitation surfaces
   Q-010 as known gap.
 
+
+**Framing & evidence (2026-05 onward)**
+
+- **`D-2026-05-21-013`** — Spatio-temporal awareness supersedes the
+  temporal-only framing.
+- **`D-2026-08-10-014`** — Neuroimaging evidence pivot: the program is
+  stalled on evidence; commits to acquiring direct measurement of the
+  mammalian neocortex via an incremental modality ladder
+  (`OBS-2026-08-10-005`), with the terminal requirement (human,
+  mesoscale, millisecond, column-level dynamics during continuous
+  learning) held as asymptote, not near-term build target.
+
 ## What we have ruled out
 
 - **`DE-2026-04-28-001`** — Producing mapping tables or interop documents
@@ -107,7 +120,7 @@ Eleven decisions to date, all made on 2026-04-28. Grouped by purpose:
 
 ## What we are investigating
 
-Five active research threads:
+Seven active research threads:
 
 | ID | Status | Current question |
 |---|---|---|
@@ -116,6 +129,8 @@ Five active research threads:
 | **`T003-grounding-question`** | active | What does it mean for a symbolic substrate to have a "where am I" signal of the kind proprioception provides Monty? |
 | **`T004-entity-first-principles`** | active | What is the minimal first-principles framing of what kind of entity this program is designing — from the entity's own perspective, before it has any models of self or world? |
 | **`T005-program-planning`** | active | What is the next cycle's focus, what mode are we in, and what does it take to reach the next unblock gate? |
+| **`T006-architectural-innovation`** | active | What is the architectural innovation that propagates the intelligence explosion, and how do we sharpen it from idea to specification? |
+| **`T007-neuroimaging-evidence`** | active | What evidence about neocortical organization — acquired from existing modalities and datasets first, purpose-built instruments only where a proven gap remains — can support, refine, or falsify the program's substrate-level commitments? |
 
 `T001` and `T002` are mostly trace work that proceeds through reading and
 reporting. `T003` is synthesis work that depends on the trace threads
@@ -141,6 +156,10 @@ is revised at every cycle gate.
 - **`Q-2026-04-28-003`** — What is the empirical grounding for MDEMG's
   `etaConvMult` / `etaConfigMult` / `etaSameDirMult` learning-rate
   multipliers?
+- **`Q-2026-08-10-015`** — Is nanite-class BBB-crossing instrumentation
+  eventually necessary to meet the terminal measurement requirement, or
+  can intermediate modalities suffice? *(strong-prior hypothesis with
+  explicit revision conditions; nothing near-term is gated on it)*
 
 ## Hypotheses under test
 
