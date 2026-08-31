@@ -163,9 +163,19 @@ is revised at every cycle gate.
 
 ## Hypotheses under test
 
-*None yet.* The current state is "we have questions, not hypotheses."
-Hypotheses become appropriate once the trace work has produced enough
-mechanism-level understanding to make falsifiable claims.
+Rung-1 MICrONS predictions, confirmed as written 2026-08-27,
+pre-registered before any query. All `untested`.
+
+- **`H-2026-08-27-001`** — like-to-like connectivity (calibration
+  against Ding et al. 2025; not a novel architectural claim)
+- **`H-2026-08-27-002`** — laminar predictive-coding motif classes
+  (highest-value Rung-1 test; thinnest prior)
+- **`H-2026-08-27-003`** — motif-statistic invariance / canonical
+  microcircuit (T006 Item 10; failure would pressure D-012)
+
+C3 still needs an @reh3376 graph-statistic derivation. C4 has
+no Rung-1 proxy. MICrONS query remains gated on these landing
+on `main`.
 
 ## What's load-bearing right now
 
