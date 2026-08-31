@@ -3,7 +3,7 @@ id: T007
 type: thread
 slug: neuroimaging-evidence
 created: 2026-08-10
-updated: 2026-08-10
+updated: 2026-08-31
 status: active
 confidence: 4
 where: []
@@ -65,10 +65,18 @@ completeness per the README.
 
 ## Next actions
 
-1. Per-commitment evidence map: each substrate commitment in
-   T006's plan, against the rung(s) that can adjudicate it
-2. Rung 1 execution: derive structural predictions from the
-   topology-growth and reference-frame commitments; test
-   against MICrONS public data
+1. Done: per-commitment evidence map is OBS-2026-08-10-007.
+   C1/C2/C5 confirmed 2026-08-27 as H-2026-08-27-001/002/003.
+2. Rung 1 execution: C3 graph statistic still needs @reh3376
+   derivation. Test against MICrONS public data only after
+   H-artifacts are on `main`. No query in this change.
 3. Collaboration surface: enumerate laminar/mesoscale labs and
-   introduction paths (rungs 2, 3, 5)
+   introduction paths (rungs 2, 3, 5) — not the current rung.
+
+## Log
+
+- 2026-08-27 — @reh3376 confirmed OBS-007 C1, C2, and C5 as
+  written; declined filing C3/C4. First H-artifacts drafted.
+- 2026-08-31 — H-2026-08-27-001/002/003 filed (untested,
+  pre-registered). Harness/query still gated. Q-015 still
+  non-gating. Residual gap still unproven.
