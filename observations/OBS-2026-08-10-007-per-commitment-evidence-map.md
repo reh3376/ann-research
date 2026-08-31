@@ -3,7 +3,7 @@ id: OBS-2026-08-10-007
 type: observation
 slug: per-commitment-evidence-map
 created: 2026-08-10
-updated: 2026-08-10
+updated: 2026-08-31
 status: recorded
 confidence: 3
 where: [T007]
@@ -14,6 +14,7 @@ provenance:
   - "OBS-2026-08-10-005 (modality evidence-gap ladder) — the rungs used as the map's columns"
   - "OBS-2026-08-10-006 (fMRI/EEG measurement limits) — constrains what rungs 3-4 may adjudicate"
   - "D-2026-04-28-004 (working agreement) — division of labor governing this artifact: candidate predictions below are derivations offered for @reh3376 confirmation, not Claude-proposed architecture; none is registered until confirmed"
+  - "conversation 2026-08-27: @reh3376 confirmed C1, C2, and C5 as written; C3 and C4 not filed. Registered as H-2026-08-27-001/002/003"
 ---
 
 # Observation: per-commitment evidence map (T006 commitments × T007 rungs)
@@ -24,10 +25,12 @@ T007 next-action 1: each sharpened substrate-level commitment,
 mapped to (a) the neocortical claim it leans on, (b) the rung(s)
 of OBS-2026-08-10-005 that can adjudicate that claim, and (c)
 where a Rung-1 (MICrONS-class) structural prediction is
-derivable *now*. Candidate predictions are stated as derivations
-awaiting @reh3376 confirmation; upon confirmation each becomes
-the vault's first H-artifacts, pre-registered **before** any
-MICrONS data is queried.
+derivable *now*. C1, C2, and C5 were confirmed as written by @reh3376 on
+2026-08-27 and are registered as H-2026-08-27-001,
+H-2026-08-27-002, and H-2026-08-27-003. They were
+pre-registered **before** any MICrONS data is queried.
+C3 still requires an @reh3376 derivation. C4 still has no
+Rung-1 proxy.
 
 ## Commitment 1 — prediction-error-driven topology growth
 
@@ -36,7 +39,7 @@ MICrONS data is queried.
   co-activation history, not a fixed genetic blueprint.
 - **Rungs:** 1 (structure ↔ prior function), 2 (learning-driven
   change in vivo, animal), asymptote (human, during learning).
-- **Rung-1 candidate prediction (awaiting confirmation):**
+- **Rung-1 prediction (confirmed 2026-08-27 as H-2026-08-27-001):**
   functionally co-tuned neurons are preferentially and more
   strongly connected than chance ("like-to-like" connectivity),
   and the effect strengthens with tuning similarity. Note: this
@@ -55,7 +58,7 @@ MICrONS data is queried.
   laminar feedforward/feedback separation, seconds-scale), 4
   (millisecond temporal signatures, coarse space). Rung-3/4 use
   carries the OBS-006 dense-sampling / ICC caveat.
-- **Rung-1 candidate prediction (awaiting confirmation):**
+- **Rung-1 prediction (confirmed 2026-08-27 as H-2026-08-27-002):**
   within the volume, excitatory cells separate into
   connectivity-motif classes whose laminar projection targets
   match the predictive-coding segregation (distinct
@@ -103,7 +106,7 @@ MICrONS data is queried.
 - **Rungs:** 1 (motif-statistics homogeneity within the
   volume), with cross-areal generality requiring datasets
   beyond a single-area volume.
-- **Rung-1 candidate prediction (awaiting confirmation):**
+- **Rung-1 prediction (confirmed 2026-08-27 as H-2026-08-27-003):**
   laminar connectivity-motif statistics are invariant across
   functional sub-regions of the imaged volume — the canonical-
   microcircuit claim in testable form. A confirmed failure
@@ -131,10 +134,11 @@ MICrONS data is queried.
 
 ## Follow-on work
 
-1. @reh3376 confirms, amends, or rejects each candidate
-   prediction; confirmed ones become H-2026-XX-XX-001..N
+1. Done 2026-08-27: C1/C2/C5 confirmed as written and filed as
+   H-2026-08-27-001/002/003. C3 not confirmed (still needs
+   derivation). C4 not filed (no Rung-1 proxy).
 2. Commitment-3 derivation: which graph statistic does the
    framework predict for columnar modularity?
 3. Build the Rung-1 analysis harness (MICrONS public data
-   access + motif/tuning statistics) only after H-artifacts are
-   registered
+   access + motif/tuning statistics) only after these
+   H-artifacts are on `main`. No MICrONS query in this change.
